@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+#root {
+    background-color: #04040e;
+    color: #fff;
+    width: 100%;
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
