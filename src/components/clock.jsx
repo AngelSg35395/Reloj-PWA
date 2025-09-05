@@ -23,7 +23,7 @@ export function Clock() {
         <main className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center bg-gray-900/80 rounded-xl shadow-lg w-[fit] h-[fit] flex flex-col items-center justify-center p-4 backdrop-blur-sm shadow-blue-950">
             <div className="flex gap-4 w-full justify-center items-center">
                 <div className="bg-gray-700/10 rounded-md w-fit p-2 h-16 flex items-center justify-center">
-                    <NumberTime time={hours < 12 ? hours : hours - 12} />
+                    <NumberTime time={hours <= 12 ? hours : hours - 12} />
                 </div>
                 <div className="text-5xl text-gray-400 font-mono select-none">:</div>
                 <div className="bg-gray-700/10 rounded-md w-fit p-2 h-16 flex items-center justify-center">
